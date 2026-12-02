@@ -6,23 +6,27 @@
     [
       amdgpu_top
 
-      nautilus
       thunderbird
       firefox
       gimp
       gcolor3
-      gnome-calculator
+
       libreoffice
       hunspellDicts.de-de
       hunspellDicts.en-us
-
-      gnome-themes-extra
 
       procps
       nwg-look
 
       lsd
       wiremix
+
+      nautilus
+      gnome-calendar
+      gnome-themes-extra
+      gnome-calculator
+      eog
+      celluloid
 
       #Screenshots
       grim

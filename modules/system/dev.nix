@@ -21,18 +21,19 @@ in
     rustfmt
     clippy
     rust-analyzer
-    
+
     #Go
-    
+
 
     gcc
     clang-tools
 
     sops
 
+    pkgs.uv
     python3
-    jdk21
 
+    jdk21
     openssl
   ];
 

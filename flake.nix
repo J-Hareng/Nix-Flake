@@ -15,10 +15,16 @@
       url = "github:youwen5/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
     hyprmod = {
       url = "github:BlueManCZ/hyprmod";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    sable = {
+      url = "git+https://git.sable.moe/SableClient/sable-next?ref=refs/tags/latest";
+    };
+
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -30,15 +36,15 @@
   };
 
   outputs =
-    {
-      self,
-      nixpkgs,
-      home-manager,
-      zen-browser,
-     sops-nix,
-     nix-software-center,
-      nixpkgs-stable,
-      ...
+    { self
+    , nixpkgs
+    , home-manager
+    , zen-browser
+    , sops-nix
+    , nix-software-center
+    , nixpkgs-stable
+    , sable
+    , ...
     }@inputs:
     let
       system = "x86_64-linux";

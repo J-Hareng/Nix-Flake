@@ -1,8 +1,7 @@
-{
-  config,
-  pkgs,
-  lib,
-  ...
+{ config
+, pkgs
+, lib
+, ...
 }:
 
 let
@@ -15,7 +14,7 @@ let
     # Replace this with the correct hash. Run:
     # nix-prefetch-url --unpack https://github.com/brenoperucchi/magic-mouse-gestures/archive/master.tar.gz
     # or use lib.fakeSha256 and rebuild to get the correct hash.
-    sha256 = "1xax4s7kk1s0wfxmzii5kkwng6yz9ffhcwlkana2gryc9ha4ny18";
+    sha256 = "KYAbf8FJv86d99BYx15uEeEEVuHwbA1Y0Xs+0L8wba0=";
   };
 
   # Build a derivation that installs the Python script into the Nix store.

@@ -1,8 +1,7 @@
-{
-  pkgs,
-  inputs,
-  lib,
-  ...
+{ pkgs
+, inputs
+, lib
+, ...
 }:
 
 {
@@ -43,6 +42,7 @@
     ++ [
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.home-manager.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.sable.packages.${pkgs.system}.sable-desktop
     ];
 
   # nixpkgs.config.allowUnfreePredicate =

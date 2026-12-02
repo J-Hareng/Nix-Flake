@@ -5,7 +5,9 @@
     #Apps
     #----HKA
     slack
-    vscode
+    # vscode
+    vscodium
+
     element-desktop
     jetbrains.datagrip
     jetbrains.clion
@@ -17,15 +19,15 @@
 
     # -- Tools
     bruno
+    sable-unwrapped
 
     # -- Privat
     steam
     tidal-hifi
-
+    chromium
     vesktop
     discord
-    beeper
-    beeper-bridge-manager
+
     speedtest-cli
 
     # TUI goofing around
