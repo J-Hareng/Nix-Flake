@@ -40,7 +40,6 @@
       material-symbols
 
       fastfetch
-
       brightnessctl
       sunsetr
     ]

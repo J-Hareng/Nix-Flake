@@ -1,4 +1,7 @@
 { ... }:
+let
+  battery_thresh = 80;
+in
 {
 
   services.upower.enable = true;
@@ -7,6 +10,11 @@
   services.tlp = {
     enable = true;
     settings = {
+
+      START_CHARGE_THRESH_BAT0 = battery_thresh;
+      STOP_CHARGE_THRESH_BAT0 = battery_thresh;
+      CHARGE_STOP_THRESHOLD = battery_thresh;
+
 
       CPU_SCALING_GOVERNOR_ON_AC = "performance";
       CPU_SCALING_GOVERNOR_ON_BAT = "powersave";

@@ -5,12 +5,12 @@
     #Apps
     #----HKA
     slack
+
     # vscode
     vscodium
 
-    element-desktop
     jetbrains.datagrip
-    jetbrains.clion
+    # jetbrains.clion
 
     wireshark
     obsidian
@@ -19,14 +19,12 @@
 
     # -- Tools
     bruno
-    sable-unwrapped
 
     # -- Privat
     steam
-    tidal-hifi
     chromium
     vesktop
-    discord
+    easyeffects
 
     speedtest-cli
 

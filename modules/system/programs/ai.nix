@@ -7,11 +7,6 @@ let
     PARAMETER top_k 40
     PARAMETER repeat_penalty 1.05
     PARAMETER num_predict 64
-    PARAMETER stop "<|endoftext|>"
-    PARAMETER stop "<|fim_pad|>"
-    PARAMETER stop "<|fim_prefix|>"
-    PARAMETER stop "<|fim_suffix|>"
-    PARAMETER stop "<|fim_middle|>"
   '';
 
   modelfile-qwen15b = pkgs.writeText "Modelfile-qwen2.5-coder-1.5b-4k" ''

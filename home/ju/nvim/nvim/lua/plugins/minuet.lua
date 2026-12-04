@@ -4,7 +4,6 @@ return {
     config = function()
       require("minuet").setup({
         provider = "openai_fim_compatible",
-        notify = "debug",
         n_completions = 1,
         context_window = 512,
         add_single_line_entry = true,
