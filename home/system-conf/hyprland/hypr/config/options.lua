@@ -58,6 +58,7 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 -- config
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
+hl.env("GSK_RENDERER", "ngl")
 
 hl.env("QS_ICON_THEME", "Adwaita")
 

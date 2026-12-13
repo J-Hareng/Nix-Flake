@@ -14,10 +14,8 @@
   };
   environment.systemPackages = with pkgs; [
     nh
-  ] ++ [
-
-      inputs.nix-software-center.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
+
   programs.nh = {
     enable = true;
     flake = "/home/ju/nix-config";

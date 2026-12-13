@@ -8,7 +8,8 @@ hl.window_rule({
 
 hl.window_rule({
 	match = { class = "com.mitchellh.ghostty" },
-	opacity = 1,
+	no_blur = false,
+	opacity = 0.9,
 })
 
 hl.window_rule({
@@ -52,13 +53,6 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = { class = "Beeper" },
-	float = true,
-	size = { 800, 950 },
-	move = "monitor_w-805 34",
-})
-
-hl.window_rule({
 	name = "color",
 	float = true,
 	match = { class = "^gcolor3$" },
@@ -89,11 +83,10 @@ hl.window_rule({
 -- 3. WORKSPACE ASSIGNMENTS
 -- ============================================================
 local workspace_rules = {
-	{ class = "discord", workspace = 5 },
+	{ class = "moe.sable.client", workspace = 5 },
 	{ class = "vesktop", workspace = 5 },
 	{ class = "Slack", workspace = 5 },
 	{ class = "firefox", workspace = 3, opacity = 1.0 },
-	-- { class = "zen", workspace = 3, opacity = 1.0 }, -- Disabled to prevent conflict
 	{ class = "steam", workspace = 6 },
 	{ class = "spotify", workspace = 9 },
 	{ class = "youtubeMusic", workspace = 9 },
@@ -106,28 +99,6 @@ for _, r in ipairs(workspace_rules) do
 		opacity = r.opacity,
 	})
 end
-
--- ============================================================
--- 4. BAR / PANEL / ON‑SCREEN KEYBOARD
--- ============================================================
-hl.window_rule({
-	match = { class = "wvkbd" },
-	no_focus = true,
-	float = true,
-	pin = true,
-	no_anim = true,
-	monitor = "eDP-1",
-	size = { "100%", "40%" },
-	move = { 0, "60%" },
-})
-
-hl.window_rule({
-	match = { title = "nwg-drawer" },
-	stay_focused = true,
-	pin = true,
-	float = true,
-	monitor = "eDP-1",
-})
 
 -- ============================================================
 -- 5. DYNAMIC EVENT LISTENERS

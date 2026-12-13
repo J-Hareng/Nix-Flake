@@ -12,6 +12,7 @@
 
     # Hardware Thingis
     ./hardware/magic-mouse.nix
+  ./hardware/ipad-as-screen.nix
 
     ./system/networking/networking.nix
     # System

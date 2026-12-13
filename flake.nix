@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     # nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -30,8 +30,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nix-software-center.url = "github:snowfallorg/nix-software-center";
-
     nixos-grub-themes.url = "github:jeslie0/nixos-grub-themes";
   };
 
@@ -41,7 +39,6 @@
     , home-manager
     , zen-browser
     , sops-nix
-    , nix-software-center
     , nixpkgs-stable
     , sable
     , ...
